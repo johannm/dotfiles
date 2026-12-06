@@ -1,0 +1,19 @@
+# Ghostty config — see `ghostty +show-config --default --docs` for all options
+
+# Font: Ghostty bundles JetBrains Mono (with Nerd Font symbols) as its default,
+# so no font install is needed. Uncomment to change it.
+# font-family = JetBrains Mono
+font-size = 14
+
+# Follows macOS light/dark appearance
+theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+
+# Let Option act as Alt/Meta for tmux and nvim keybindings
+macos-option-as-alt = true
+
+window-padding-x = 4
+window-padding-y = 4
+confirm-close-surface = false
+
+# Leave cursor shape to nvim
+shell-integration-features = no-cursor

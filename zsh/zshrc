@@ -1,0 +1,30 @@
+# --- History ---
+HISTFILE=~/.zsh_history
+HISTSIZE=50000
+SAVEHIST=50000
+setopt share_history hist_ignore_all_dups hist_reduce_blanks
+
+# --- Completion (with colored, menu-style matches) ---
+autoload -Uz compinit && compinit
+zstyle ':completion:*' menu select
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'   # case-insensitive
+zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
+
+# --- Colors for ls, grep and friends ---
+export CLICOLOR=1
+alias ls='eza --icons=auto --group-directories-first'
+alias ll='eza -l --icons=auto --group-directories-first --git'
+alias la='eza -la --icons=auto --group-directories-first --git'
+alias tree='eza --tree --icons=auto'
+alias grep='grep --color=auto'
+alias diff='diff --color=auto'
+
+# --- Prompt (config: ~/.config/starship.toml) ---
+eval "$(starship init zsh)"
+
+# --- Machine-specific settings (not in the dotfiles repo) ---
+[[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
+
+# --- Plugins (keep syntax highlighting last) ---
+source "${HOMEBREW_PREFIX:-/opt/homebrew}/share/zsh-autosuggestions/zsh-autosuggestions.zsh"
+source "${HOMEBREW_PREFIX:-/opt/homebrew}/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"

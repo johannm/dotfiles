@@ -1,0 +1,7 @@
+[user]
+	name = Johann Moller
+	# email is set per machine in ~/.gitconfig.local (created by install.sh),
+	# so the work machine can use a work address.
+
+[include]
+	path = ~/.gitconfig.local
