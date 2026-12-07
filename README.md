@@ -13,6 +13,7 @@ My macOS terminal setup: Ghostty + tmux + zsh + starship + Neovim, all themed wi
 | `config/nvim/` | `~/.config/nvim/` | Neovim 0.12+ with built-in `vim.pack`, LSP, treesitter, fzf-lua, gitsigns, which-key |
 | `git/gitconfig` | `~/.gitconfig` | Name; includes `~/.gitconfig.local` for the per-machine email |
 | `claude/CLAUDE.md` | `~/.claude/CLAUDE.md` | Global instructions for Claude Code |
+| `claude/settings.json` | `~/.claude/settings.json` | Claude Code settings: no commit/PR attribution, feedback survey off |
 | `Brewfile` | | Command-line tools, language servers and Ghostty |
 
 ## Setting up a new Mac
@@ -34,8 +35,6 @@ These files are not in the repo:
 
 - `~/.gitconfig.local`: git email. `install.sh` creates it, copying the email from an existing `~/.gitconfig` or asking for one.
 - `~/.zshrc.local`: anything machine-specific, such as work aliases, `PATH` entries or environment variables. Sourced at the end of `.zshrc` if it exists.
-
-`claude/CLAUDE.md` mentions the `attribution` setting in `~/.claude/settings.json`. That file isn't synced, so set it on a new machine too.
 
 ## Editing
 

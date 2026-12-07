@@ -19,6 +19,7 @@ LINKS=(
   "config/tmux             .config/tmux"
   "config/nvim             .config/nvim"
   "claude/CLAUDE.md        .claude/CLAUDE.md"
+  "claude/settings.json     .claude/settings.json"
 )
 
 link() {
